@@ -19,7 +19,8 @@ The bounce off the $58.58 low is fading, so the $58 shelf breaks and prints
 a fresh marginal low before buyers step in.
 
 The program checks its own output against the gate (UTF-8 text, 1–180
-characters, not only whitespace) before writing it.
+characters, not only whitespace, and naming one specific price in USD)
+before writing it.
 
 ---
 
